@@ -1,5 +1,24 @@
 # jsonから画像をpng出力
 
+- package.json
+```json
+{
+  "name": "aikatsu-planet-ranking",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "glob": "^8.0.3",
+  }
+}
+```
+
+- index.js
 ```js
 const glob = require("glob");
 const fs = require("fs");
