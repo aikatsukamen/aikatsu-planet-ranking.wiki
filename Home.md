@@ -13,7 +13,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "glob": "^8.0.3",
+    "glob": "^8.0.3"
   }
 }
 ```
