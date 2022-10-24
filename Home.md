@@ -50,3 +50,22 @@ glob("*_*.json", function (er, files) {
   }
 });
 ```
+
+# pngをjpgにする
+
+```python
+from PIL import Image
+import glob
+
+png_list = glob.glob('{pngがあるディレクトリ}/*.png')
+
+for pngfile in png_list:
+  png = Image.open(pngfile)
+  png.load() # required for png.split()
+  jpgfile = pngfile.replace(".png", ".jpg")
+
+  background = Image.new("RGB", png.size, (255, 255, 255)) # 背景色
+  background.paste(png, mask=png.split()[3]) # 3 is the alpha channel
+
+  background.save(jpgfile, 'JPEG', quality=80)
+```
